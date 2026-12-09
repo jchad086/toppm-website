@@ -23,3 +23,7 @@ South Glengarry is where most of the growth around Cornwall is happening, from n
 Our Cornwall office is minutes from the township line, which means fast showings, quick maintenance response and regular inspections without a premium for distance. We market on the major rental platforms, screen every applicant thoroughly, prepare the Ontario Standard Lease and manage the tenancy from move-in to move-out.
 
 Rural properties get a maintenance plan that reflects how they actually work: well and septic checks, seasonal tasks, and trades who know the township.
+
+## Looking for a Rental in South Glengarry?
+
+Our South Glengarry rentals cover Glen Walter, Summerstown, Williamstown, Martintown and Green Valley. When an apartment or house for rent in South Glengarry becomes available, it goes on our [rental listings](/cornwall-rental-properties) page, and people on our [alert list](https://forms.gle/EGHFyDy4XwBKJ2TW8) hear first.

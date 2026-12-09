@@ -26,6 +26,7 @@ const faqs = [
   { q: 'How long does the application take?', a: 'Most applications are reviewed within one to two business days once we have all of the documents.' },
   { q: 'What happens if something breaks?', a: `Submit a maintenance request by email or phone and we schedule the repair. For emergencies such as no heat, flooding or a lockout, call ${site.phone.display} any time, day or night.` },
   { q: 'How do I pay rent?', a: 'Rent is paid electronically on the first of the month. We’ll set this up with you at lease signing.' },
+  { q: 'Are utilities included in the rent?', a: 'It depends on the unit, and each listing says which. Of our recent Cornwall rentals, the Reneal Street unit included utilities and the 8th Street East unit did not.' },
   { q: 'Do you allow pets?', a: 'It depends on the property. Each listing states whether pets are considered. In Ontario, landlords cannot charge pet deposits, and we follow the Residential Tenancies Act.' },
   { q: 'How do I hear about new listings first?', a: 'Sign up for listing alerts. We email subscribers before units are posted to the public rental sites.' },
 ];
@@ -81,12 +82,15 @@ const faqs = [
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" id="rentals">
     <div class="container">
       <div class="section-head">
         <p class="eyebrow">Listings</p>
-        <h2>Current and recent Cornwall rentals</h2>
+        <h2>Apartments and Houses for Rent in Cornwall, Ontario</h2>
+        <p>We rent apartments and houses in Cornwall and across SD&amp;G, from units in duplexes and triplexes to single homes. Current openings are on our <a href="/cornwall-rental-properties">Cornwall rental listings</a> page. If nothing is available, sign up for <a href={site.listingAlertsUrl} rel="noopener" target="_blank">listing alerts</a>: we email subscribers before units are posted to the public rental sites.</p>
+        <p>Looking for a house rental in Cornwall? <a href="#renter-contact">Ask us what is coming up.</a></p>
       </div>
+      <h3 class="listings-heading">Current and recent Cornwall rentals</h3>
       <div class="grid grid--3">{listings.map((l) => <ListingCard listing={l} />)}</div>
       <p class="center more"><a href="/cornwall-rental-properties" class="link-arrow">All rental listings</a></p>
     </div>
@@ -112,6 +116,7 @@ const faqs = [
   .timeline__num { display: inline-grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: var(--green); color: #fff; font-family: var(--font-heading); font-weight: 700; }
   .timeline h3 { font-size: var(--step-1); margin-bottom: 0.25em; }
   .timeline p { color: var(--text-muted); margin: 0; }
+  .listings-heading { margin-bottom: 1.25rem; }
   .more { margin-top: 2rem; }
   .renter-grid { display: grid; gap: 2.5rem; }
   @media (min-width: 960px) { .renter-grid { grid-template-columns: 1.1fr 1fr; align-items: start; } }

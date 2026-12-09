@@ -23,3 +23,5 @@ Lancaster and South Glengarry draw tenants who want space, water and an easy dri
 TOP Property Management handles the full cycle for Lancaster owners, including rent-ready preparation, professional listings, screening, lease signing, move-in inspections, rent collection and maintenance. Owners receive direct deposit by the 10th of each month, monthly statements and inspection reports with photos.
 
 Our 24/7 emergency line covers every property we manage. For rural homes that means a plan for power outages, wells and septic issues, not just a phone number.
+
+Looking to rent rather than manage a property? See [South Glengarry rentals](/property-management/south-glengarry).
